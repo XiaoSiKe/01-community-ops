@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!assets/
+!assets/01player.png
+!01-community-ops/
+!01-community-ops/SKILL.md
+!01-community-ops/references/
+!01-community-ops/references/community.md
+!01-community-ops/references/operations.md
+!01-community-ops/references/cohort.md
+!01-community-ops/references/leader-handbook.md
+!01-community-ops/references/review.md
+!01-community-ops/references/rewards.md
+!01-community-ops/references/worksheets.md
