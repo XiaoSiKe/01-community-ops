@@ -9,7 +9,7 @@
 
 ## 安装
 
-下载 [v1.0.0 安装包](https://github.com/XiaoSiKe/01-community-ops/releases/download/v1.0.0/01-community-ops-v1.0.0.zip)，解压后把整个 `01-community-ops` 文件夹放进个人 Agent Skills 目录，例如 `~/.agents/skills/`。最终入口应为 `~/.agents/skills/01-community-ops/SKILL.md`。新开一个会话即可用 `$01-community-ops` 调用。已有同名安装时，先确认它的位置再更新。
+下载 [v1.1.0 安装包](https://github.com/XiaoSiKe/01-community-ops/releases/download/v1.1.0/01-community-ops-v1.1.0.zip)，解压后把整个 `01-community-ops` 文件夹放进个人 Agent Skills 目录，例如 `~/.agents/skills/`。最终入口应为 `~/.agents/skills/01-community-ops/SKILL.md`。新开一个会话即可用 `$01-community-ops` 调用。已有同名安装时，先确认它的位置再更新。
 
 ## 怎么用
 
@@ -18,6 +18,10 @@
 - **校园分社试办**　“有两位发起人，每周只有周六晚上有空。帮我们选第一场活动、写招募通知，约定什么结果值得再办一场。”
 - **总社资源协调**　“两所高校都想周五请同一位讲师。一边是零基础入门，一边要现场改作品。请给可兑现的安排和交接单。”
 - **首周复盘**　“群里 20 人，12 人交了首作，8 人收到点评。我们下周只有两次集中时间，怎么安排？要记哪几个数？”
+
+## 方法怎么用在社区里
+
+面对“新人没交作品，要不要加积分”，先看他是否会做、当时有没有提交机会、是否还想做这个题目。遇到“谁最活跃谁当组长”，可以用一位很少发言、却修好全组模板的成员检验选拔标准。需求访谈与事前验尸用于试办取舍；苏格拉底式追问、COM-B 与自我决定理论用于带教、复盘和激励。按场景调用，无须另外安装插件。[方法与实例](01-community-ops/references/methods.md) · [开源来源与许可](01-community-ops/THIRD-PARTY-NOTICES.md)
 
 ## 按职责找手册
 
